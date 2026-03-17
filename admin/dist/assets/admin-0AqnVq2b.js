@@ -1,0 +1,1 @@
+import{h as t}from"./auth-Cpeiz5Fm.js";const o={getAuditLogs:i=>t.get("/admin/audit-logs",{params:i}),getConfig:()=>t.get("/admin/config"),updateConfig:i=>t.put("/admin/config",{configs:i})};export{o as a};
